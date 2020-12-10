@@ -1,0 +1,4 @@
+- mirror go gtp/kgs bot
+- KGS learning curve diagram generator with future improvement estimation (using GnuPlot)
+- Board influence visualization (from sgf)
+- Automatic game reviewer script (using GnuGo and GnuPlot)
